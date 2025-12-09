@@ -1,0 +1,14 @@
+{
+    "name": "simpleframework/framework",
+    "description": "A simple web framework built from scratch",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "SimpleFramework\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1"
+    }
+}
+
